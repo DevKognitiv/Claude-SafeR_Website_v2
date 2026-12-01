@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-11-30T07:06:54.023Z",
+  "checkedAt": "2026-12-01T15:03:49.591Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
-    "ok": 11,
-    "okNoPrice": 103,
-    "priceUpdated": 0,
-    "priceRejected": 3,
-    "imageAdded": 0,
+    "ok": 12,
+    "okNoPrice": 102,
+    "priceUpdated": 4,
+    "priceRejected": 5,
+    "imageAdded": 2,
     "browserRequired": 0,
     "robotsBlocked": 0,
     "unreachable": 3
@@ -73,7 +73,7 @@
     "reolink": {
       "products": 10,
       "ok": 10,
-      "priceUpdated": 0,
+      "priceUpdated": 4,
       "browserRequired": 0,
       "blocked": 0,
       "failed": 0
@@ -350,14 +350,16 @@
       "brand": "ecoflow",
       "url": "https://www.ecoflow.com/us/delta-2-portable-power-station",
       "status": "ok-no-price",
-      "sourceCurrency": "USD"
+      "sourceCurrency": "USD",
+      "imageAdded": true
     },
     {
       "id": "ecoflow-110w-solar-panel",
       "brand": "ecoflow",
       "url": "https://www.ecoflow.com/us/110w-solar-panel",
       "status": "ok-no-price",
-      "sourceCurrency": "USD"
+      "sourceCurrency": "USD",
+      "imageAdded": true
     },
     {
       "id": "eufy-video-doorbell-e340",
@@ -514,9 +516,11 @@
       "id": "hikvision-ds-2cd2347g2-lu",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/network-cameras/colorvu-series/ds-2cd2347g2-lu/",
-      "status": "ok-no-price",
+      "status": "ok",
+      "sourcePrice": 0,
       "sourceCurrency": "USD",
-      "note": "browser"
+      "note": "browser",
+      "priceRejected": "out-of-range 149.99→0"
     },
     {
       "id": "hikvision-ds-2de2a404iw-de3",
@@ -581,24 +585,27 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-4-pro/",
       "status": "ok",
-      "sourcePrice": 150.49,
-      "sourceCurrency": "USD"
+      "sourcePrice": 214.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "150.49 → 214.99"
     },
     {
       "id": "reolink-argus-pt-ultra",
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-pt-ultra/",
       "status": "ok",
-      "sourcePrice": 99.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 166.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "99.99 → 166.99"
     },
     {
       "id": "reolink-argus-3-pro",
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-3-pro/",
       "status": "ok",
-      "sourcePrice": 79.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 87.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "79.99 → 87.99"
     },
     {
       "id": "reolink-duo-3-poe",
@@ -612,8 +619,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/rlc-1224a/",
       "status": "ok",
-      "sourcePrice": 90.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 504.99,
+      "sourceCurrency": "USD",
+      "priceRejected": "out-of-range 90.99→504.99"
     },
     {
       "id": "reolink-trackmix-wifi",
@@ -627,8 +635,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/e1-pro/",
       "status": "ok",
-      "sourcePrice": 52.49,
-      "sourceCurrency": "USD"
+      "sourcePrice": 69.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "52.49 → 69.99"
     },
     {
       "id": "reolink-video-doorbell-wifi",
