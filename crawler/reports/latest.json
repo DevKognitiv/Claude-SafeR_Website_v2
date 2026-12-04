@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-02T20:48:20.604Z",
+  "checkedAt": "2026-12-04T00:25:51.308Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
-    "ok": 12,
-    "okNoPrice": 102,
+    "ok": 10,
+    "okNoPrice": 104,
     "priceUpdated": 1,
-    "priceRejected": 4,
+    "priceRejected": 2,
     "imageAdded": 0,
     "browserRequired": 0,
     "robotsBlocked": 0,
@@ -514,21 +514,17 @@
       "id": "hikvision-ds-2cd2347g2-lu",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/network-cameras/colorvu-series/ds-2cd2347g2-lu/",
-      "status": "ok",
-      "sourcePrice": 0,
+      "status": "ok-no-price",
       "sourceCurrency": "USD",
-      "note": "browser",
-      "priceRejected": "out-of-range 149.99→0"
+      "note": "browser"
     },
     {
       "id": "hikvision-ds-2de2a404iw-de3",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/ip-ptz-cameras/value-series/ds-2de2a404iw-de3/",
-      "status": "ok",
-      "sourcePrice": 0,
+      "status": "ok-no-price",
       "sourceCurrency": "USD",
-      "note": "browser",
-      "priceRejected": "out-of-range 299.99→0"
+      "note": "browser"
     },
     {
       "id": "hikvision-ds-7608nxi-k2-8p",
@@ -591,8 +587,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-pt-ultra/",
       "status": "ok",
-      "sourcePrice": 166.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 149.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "166.99 → 149.99"
     },
     {
       "id": "reolink-argus-3-pro",
@@ -615,8 +612,7 @@
       "url": "https://reolink.com/product/rlc-1224a/",
       "status": "ok",
       "sourcePrice": 129.99,
-      "sourceCurrency": "USD",
-      "priceUpdated": "90.99 → 129.99"
+      "sourceCurrency": "USD"
     },
     {
       "id": "reolink-trackmix-wifi",
