@@ -174,7 +174,7 @@
     ],
     "crawl": {
       "status": "ok",
-      "lastChecked": "2026-12-08T10:21:33.681Z",
+      "lastChecked": "2026-12-09T10:25:52.496Z",
       "sourceTitle": "EcoFlow RIVER 2 Portable Power Station | EcoFlow US | EcoFlow US",
       "sourcePrice": "11999",
       "sourceCurrency": "USD",
@@ -361,7 +361,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-08T10:21:33.681Z",
+      "lastChecked": "2026-12-09T10:25:52.496Z",
       "sourceTitle": "EcoFlow DELTA 2",
       "sourceCurrency": "USD",
       "imageUrl": "https://websiteoss.ecoflow.com/media/delta2/pc/8ffbd023f0fdc44f69f8ed08387f99e1.jpg"
@@ -555,7 +555,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-08T10:21:33.681Z",
+      "lastChecked": "2026-12-09T10:25:52.496Z",
       "sourceTitle": "EcoFlow 110W Portable Solar Panel",
       "sourceCurrency": "USD",
       "imageUrl": "https://websiteoss.ecoflow.com/media/solarpanel_110w/pc/a26f953535aae0c994ef6487e7907778.jpg"
