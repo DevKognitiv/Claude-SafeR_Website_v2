@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-09T10:25:52.496Z",
+  "checkedAt": "2026-12-10T13:45:33.469Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
-    "ok": 11,
-    "okNoPrice": 103,
+    "ok": 12,
+    "okNoPrice": 102,
     "priceUpdated": 0,
-    "priceRejected": 3,
+    "priceRejected": 4,
     "imageAdded": 0,
     "browserRequired": 0,
     "robotsBlocked": 0,
@@ -514,9 +514,11 @@
       "id": "hikvision-ds-2cd2347g2-lu",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/network-cameras/colorvu-series/ds-2cd2347g2-lu/",
-      "status": "ok-no-price",
+      "status": "ok",
+      "sourcePrice": 0,
       "sourceCurrency": "USD",
-      "note": "browser"
+      "note": "browser",
+      "priceRejected": "out-of-range 149.99→0"
     },
     {
       "id": "hikvision-ds-2de2a404iw-de3",
