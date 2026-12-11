@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-10T13:45:33.469Z",
+  "checkedAt": "2026-12-11T14:19:32.405Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
-    "ok": 12,
-    "okNoPrice": 102,
+    "ok": 11,
+    "okNoPrice": 103,
     "priceUpdated": 0,
     "priceRejected": 4,
     "imageAdded": 0,
@@ -514,11 +514,9 @@
       "id": "hikvision-ds-2cd2347g2-lu",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/network-cameras/colorvu-series/ds-2cd2347g2-lu/",
-      "status": "ok",
-      "sourcePrice": 0,
+      "status": "ok-no-price",
       "sourceCurrency": "USD",
-      "note": "browser",
-      "priceRejected": "out-of-range 149.99→0"
+      "note": "browser"
     },
     {
       "id": "hikvision-ds-2de2a404iw-de3",
@@ -614,8 +612,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/rlc-1224a/",
       "status": "ok",
-      "sourcePrice": 129.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 504.99,
+      "sourceCurrency": "USD",
+      "priceRejected": "out-of-range 129.99→504.99"
     },
     {
       "id": "reolink-trackmix-wifi",
