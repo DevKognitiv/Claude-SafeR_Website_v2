@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-13T12:27:03.881Z",
+  "checkedAt": "2026-12-14T13:11:12.016Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
-    "ok": 12,
-    "okNoPrice": 102,
-    "priceUpdated": 0,
-    "priceRejected": 4,
+    "ok": 11,
+    "okNoPrice": 103,
+    "priceUpdated": 4,
+    "priceRejected": 3,
     "imageAdded": 0,
     "browserRequired": 0,
     "robotsBlocked": 0,
@@ -73,7 +73,7 @@
     "reolink": {
       "products": 10,
       "ok": 10,
-      "priceUpdated": 0,
+      "priceUpdated": 4,
       "browserRequired": 0,
       "blocked": 0,
       "failed": 0
@@ -524,11 +524,9 @@
       "id": "hikvision-ds-2de2a404iw-de3",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/ip-ptz-cameras/value-series/ds-2de2a404iw-de3/",
-      "status": "ok",
-      "sourcePrice": 0,
+      "status": "ok-no-price",
       "sourceCurrency": "USD",
-      "note": "browser",
-      "priceRejected": "out-of-range 299.99→0"
+      "note": "browser"
     },
     {
       "id": "hikvision-ds-7608nxi-k2-8p",
@@ -583,8 +581,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-4-pro/",
       "status": "ok",
-      "sourcePrice": 214.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 179.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "214.99 → 179.99"
     },
     {
       "id": "reolink-argus-pt-ultra",
@@ -599,8 +598,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-3-pro/",
       "status": "ok",
-      "sourcePrice": 99.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 94.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "99.99 → 94.99"
     },
     {
       "id": "reolink-duo-3-poe",
@@ -614,8 +614,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/rlc-1224a/",
       "status": "ok",
-      "sourcePrice": 129.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 110.49,
+      "sourceCurrency": "USD",
+      "priceUpdated": "129.99 → 110.49"
     },
     {
       "id": "reolink-trackmix-wifi",
@@ -629,8 +630,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/e1-pro/",
       "status": "ok",
-      "sourcePrice": 59.49,
-      "sourceCurrency": "USD"
+      "sourcePrice": 55.29,
+      "sourceCurrency": "USD",
+      "priceUpdated": "59.49 → 55.29"
     },
     {
       "id": "reolink-video-doorbell-wifi",
