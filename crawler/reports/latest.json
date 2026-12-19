@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-18T04:37:00.076Z",
+  "checkedAt": "2026-12-19T04:29:59.230Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
-    "ok": 10,
-    "okNoPrice": 104,
-    "priceUpdated": 0,
-    "priceRejected": 2,
+    "ok": 12,
+    "okNoPrice": 102,
+    "priceUpdated": 1,
+    "priceRejected": 4,
     "imageAdded": 0,
     "browserRequired": 0,
     "robotsBlocked": 0,
@@ -73,7 +73,7 @@
     "reolink": {
       "products": 10,
       "ok": 10,
-      "priceUpdated": 0,
+      "priceUpdated": 1,
       "browserRequired": 0,
       "blocked": 0,
       "failed": 0
@@ -514,17 +514,21 @@
       "id": "hikvision-ds-2cd2347g2-lu",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/network-cameras/colorvu-series/ds-2cd2347g2-lu/",
-      "status": "ok-no-price",
+      "status": "ok",
+      "sourcePrice": 0,
       "sourceCurrency": "USD",
-      "note": "browser"
+      "note": "browser",
+      "priceRejected": "out-of-range 149.99→0"
     },
     {
       "id": "hikvision-ds-2de2a404iw-de3",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/ip-ptz-cameras/value-series/ds-2de2a404iw-de3/",
-      "status": "ok-no-price",
+      "status": "ok",
+      "sourcePrice": 0,
       "sourceCurrency": "USD",
-      "note": "browser"
+      "note": "browser",
+      "priceRejected": "out-of-range 299.99→0"
     },
     {
       "id": "hikvision-ds-7608nxi-k2-8p",
@@ -579,8 +583,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-4-pro/",
       "status": "ok",
-      "sourcePrice": 179.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 214.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "179.99 → 214.99"
     },
     {
       "id": "reolink-argus-pt-ultra",
