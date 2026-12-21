@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-20T04:14:02.246Z",
+  "checkedAt": "2026-12-21T04:44:29.218Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
-    "ok": 11,
-    "okNoPrice": 103,
+    "ok": 10,
+    "okNoPrice": 104,
     "priceUpdated": 0,
-    "priceRejected": 3,
+    "priceRejected": 2,
     "imageAdded": 0,
     "browserRequired": 0,
     "robotsBlocked": 0,
@@ -522,11 +522,9 @@
       "id": "hikvision-ds-2de2a404iw-de3",
       "brand": "hikvision",
       "url": "https://www.hikvision.com/us-en/products/network-products/ip-ptz-cameras/value-series/ds-2de2a404iw-de3/",
-      "status": "ok",
-      "sourcePrice": 0,
+      "status": "ok-no-price",
       "sourceCurrency": "USD",
-      "note": "browser",
-      "priceRejected": "out-of-range 299.99→0"
+      "note": "browser"
     },
     {
       "id": "hikvision-ds-7608nxi-k2-8p",
