@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-21T04:44:29.218Z",
+  "checkedAt": "2026-12-22T05:59:42.253Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
     "ok": 10,
     "okNoPrice": 104,
-    "priceUpdated": 0,
+    "priceUpdated": 5,
     "priceRejected": 2,
     "imageAdded": 0,
     "browserRequired": 0,
@@ -73,7 +73,7 @@
     "reolink": {
       "products": 10,
       "ok": 10,
-      "priceUpdated": 0,
+      "priceUpdated": 5,
       "browserRequired": 0,
       "blocked": 0,
       "failed": 0
@@ -579,24 +579,27 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-4-pro/",
       "status": "ok",
-      "sourcePrice": 214.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 169.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "214.99 → 169.99"
     },
     {
       "id": "reolink-argus-pt-ultra",
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-pt-ultra/",
       "status": "ok",
-      "sourcePrice": 112.49,
-      "sourceCurrency": "USD"
+      "sourcePrice": 159.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "112.49 → 159.99"
     },
     {
       "id": "reolink-argus-3-pro",
       "brand": "reolink",
       "url": "https://reolink.com/product/argus-3-pro/",
       "status": "ok",
-      "sourcePrice": 94.99,
-      "sourceCurrency": "USD"
+      "sourcePrice": 89.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "94.99 → 89.99"
     },
     {
       "id": "reolink-duo-3-poe",
@@ -610,8 +613,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/rlc-1224a/",
       "status": "ok",
-      "sourcePrice": 110.49,
-      "sourceCurrency": "USD"
+      "sourcePrice": 129.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "110.49 → 129.99"
     },
     {
       "id": "reolink-trackmix-wifi",
@@ -625,8 +629,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/e1-pro/",
       "status": "ok",
-      "sourcePrice": 55.29,
-      "sourceCurrency": "USD"
+      "sourcePrice": 69.99,
+      "sourceCurrency": "USD",
+      "priceUpdated": "55.29 → 69.99"
     },
     {
       "id": "reolink-video-doorbell-wifi",
