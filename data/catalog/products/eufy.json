@@ -215,7 +215,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-28T05:26:10.212Z",
+      "lastChecked": "2026-12-29T06:28:52.930Z",
       "sourceTitle": "eufy | Smart Home Simplified",
       "sourceCurrency": "USD",
       "note": "browser"
@@ -433,7 +433,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-28T05:26:10.212Z",
+      "lastChecked": "2026-12-29T06:28:52.930Z",
       "sourceTitle": "eufy | Smart Home Simplified",
       "sourceCurrency": "USD",
       "note": "browser"
@@ -655,7 +655,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-28T05:26:10.212Z",
+      "lastChecked": "2026-12-29T06:28:52.930Z",
       "sourceTitle": "eufy | Smart Home Simplified",
       "sourceCurrency": "USD",
       "note": "browser"
@@ -871,7 +871,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-28T05:26:10.212Z",
+      "lastChecked": "2026-12-29T06:28:52.930Z",
       "sourceTitle": "eufy | Smart Home Simplified",
       "sourceCurrency": "USD",
       "note": "browser"
@@ -1068,13 +1068,11 @@
       "eufy-video-doorbell-e340"
     ],
     "crawl": {
-      "status": "ok",
-      "lastChecked": "2026-12-28T05:26:10.212Z",
-      "sourceTitle": "Indoor Cam E220",
-      "sourceAvailability": "in-stock",
-      "sourcePrice": "59.99",
+      "status": "ok-no-price",
+      "lastChecked": "2026-12-29T06:28:52.930Z",
+      "sourceTitle": "eufy | Smart Home Simplified",
       "sourceCurrency": "USD",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/Indoor_Cam_E220_d63583c9-a6dd-45ef-842a-c0afe2e059d5.png?v=1786955303"
+      "note": "browser"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0504/7094/4954/files/Indoor_Cam_E220_d63583c9-a6dd-45ef-842a-c0afe2e059d5.png?v=1786955303"
   },
@@ -1287,7 +1285,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-28T05:26:10.212Z",
+      "lastChecked": "2026-12-29T06:28:52.930Z",
       "sourceTitle": "eufy | Smart Home Simplified",
       "sourceCurrency": "USD",
       "note": "browser"
@@ -1504,7 +1502,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-28T05:26:10.212Z",
+      "lastChecked": "2026-12-29T06:28:52.930Z",
       "sourceTitle": "eufy | Smart Home Simplified",
       "sourceCurrency": "USD",
       "note": "browser"
@@ -1681,7 +1679,7 @@
     ],
     "crawl": {
       "status": "ok-no-price",
-      "lastChecked": "2026-12-28T05:26:10.212Z",
+      "lastChecked": "2026-12-29T06:28:52.930Z",
       "sourceTitle": "eufy | Smart Home Simplified",
       "sourceCurrency": "USD",
       "note": "browser"
