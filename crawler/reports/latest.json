@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-29T06:28:52.930Z",
+  "checkedAt": "2026-12-30T05:35:37.143Z",
   "dryRun": false,
   "browser": true,
   "totals": {
     "products": 117,
     "ok": 10,
     "okNoPrice": 104,
-    "priceUpdated": 4,
+    "priceUpdated": 1,
     "priceRejected": 3,
     "imageAdded": 0,
     "browserRequired": 0,
@@ -73,7 +73,7 @@
     "reolink": {
       "products": 10,
       "ok": 10,
-      "priceUpdated": 4,
+      "priceUpdated": 1,
       "browserRequired": 0,
       "blocked": 0,
       "failed": 0
@@ -582,8 +582,7 @@
       "url": "https://reolink.com/product/argus-4-pro/",
       "status": "ok",
       "sourcePrice": 214.99,
-      "sourceCurrency": "USD",
-      "priceUpdated": "169.99 → 214.99"
+      "sourceCurrency": "USD"
     },
     {
       "id": "reolink-argus-pt-ultra",
@@ -591,8 +590,7 @@
       "url": "https://reolink.com/product/argus-pt-ultra/",
       "status": "ok",
       "sourcePrice": 134.99,
-      "sourceCurrency": "USD",
-      "priceUpdated": "159.99 → 134.99"
+      "sourceCurrency": "USD"
     },
     {
       "id": "reolink-argus-3-pro",
@@ -600,8 +598,7 @@
       "url": "https://reolink.com/product/argus-3-pro/",
       "status": "ok",
       "sourcePrice": 94.99,
-      "sourceCurrency": "USD",
-      "priceUpdated": "89.99 → 94.99"
+      "sourceCurrency": "USD"
     },
     {
       "id": "reolink-duo-3-poe",
@@ -615,9 +612,9 @@
       "brand": "reolink",
       "url": "https://reolink.com/product/rlc-1224a/",
       "status": "ok",
-      "sourcePrice": 110.49,
+      "sourcePrice": 129.99,
       "sourceCurrency": "USD",
-      "priceUpdated": "129.99 → 110.49"
+      "priceUpdated": "110.49 → 129.99"
     },
     {
       "id": "reolink-trackmix-wifi",
